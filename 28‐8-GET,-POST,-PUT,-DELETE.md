@@ -1,4 +1,4 @@
-🔵 28-8 GET, POST, PUT, DELETE
+### 🔵 28-8 GET, POST, PUT, DELETE
 
 🧠 সহজ বোঝা
 
